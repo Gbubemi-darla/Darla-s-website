@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darla Diary - Portfolio</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #fef6f2;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+    .hero {
+      background: #fddbe7;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5em;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: auto;
+    }
+    .hero img {
+      margin-top: 20px;
+      max-width: 200px;
+      border-radius: 10px;
+    }
+    .intro {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    .intro img {
+      max-width: 200px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+    .intro h2 {
+      font-size: 1.8em;
+    }
+    .intro p {
+      max-width: 600px;
+      text-align: center;
+    }
+    .intro button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #ff8ca3;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .brands, .skills, .projects, .contact {
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .brands img, .skills img {
+      margin: 10px;
+      height: 40px;
+    }
+    .projects-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .project-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 280px;
+      text-align: left;
+    }
+    .project-card img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .project-card h3 {
+      margin-top: 10px;
+    }
+    .contact form {
+      max-width: 400px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .contact input, .contact textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .contact button {
+      padding: 10px;
+      background-color: #ff8ca3;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .footer {
+      background-color: #fcdede;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DARLA DIARY</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, I’m Darla</h1>
+    <p>Aspiring Junior Software Engineer, Entry-Level Data Analyst & QA Tester. 
+       Currently a Software Engineering student at Miva Open University, building 
+       projects with HTML, CSS, JavaScript, and MySQL.</p>
+    <img src="your-photo-1.jpg" alt="Darla professional headshot">
+  </section>
+
+  <section class="intro" id="about">
+    <img src="your-photo-2.jpg" alt="Darla working on laptop">
+    <h2>Welcome! Let’s Connect</h2>
+    <p>I am passionate about creating efficient, user-friendly, and impactful digital solutions. 
+       Whether it’s coding a responsive website, analyzing data for insights, or testing software for quality, 
+       I approach each challenge with curiosity and dedication. Let’s build something amazing together.</p>
+    <button onclick="window.location.href='#projects'">View My Projects</button>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>Skills</h2>
+    <img src="html-logo.png" alt="HTML">
+    <img src="css-logo.png" alt="CSS">
+    <img src="js-logo.png" alt="JavaScript">
+    <img src="mysql-logo.png" alt="MySQL">
+    <img src="github-logo.png" alt="GitHub">
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="project1.jpg" alt="Project 1 screenshot">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio website built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <img src="project2.jpg" alt="Project 2 screenshot">
+        <h3>Data Dashboard</h3>
+        <p>An interactive dashboard visualizing datasets using MySQL and JavaScript charts.</p>
+      </div>
+      <div class="project-card">
+        <img src="project3.jpg" alt="Project 3 screenshot">
+        <h3>QA Automation Scripts</h3>
+        <p>Automated software testing scripts using Selenium for faster bug detection.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <div class="footer">
+    <p>Everyone has a superpower. Mine is turning ideas into working solutions. 
+       Ready to see how I can help your next project succeed?</p>
+  </div>
+</body>
+</html>
